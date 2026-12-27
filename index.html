@@ -87,20 +87,28 @@ img{display:block;max-width:100%;height:auto}
 <div class="links"><a href="https://github.com/Solgio/Linear-Programming-HAQ/blob/HEAD/Linear-Programming-HAQ.pdf">Read the paper</a><a href="https://github.com/Solgio/Linear-Programming-HAQ">Code</a></div>
 </div></section>
 
-<section class="band"><div class="in split flip">
+<section class="band" id="dip-viewer"><div class="in">
+<h2>DIP Viewer: searching and verifying digital archives</h2>
+<p>Digital archives hand out documents in packages called DIPs: folders of files described by XML metadata. DIP Viewer is a desktop app that opens a package, makes it searchable and checks that its files are intact.</p>
+<p>I built it with a university team in Padua, using Angular, Electron, TypeScript and SQLite.</p>
+<div class="facts">
+<div><h3>My part</h3><p>Mainly the search interface: metadata filters, checks that catch contradictory filters, result cards, and integration and system tests.</p></div>
+<div><h3>Search by meaning</h3><p>Besides filters, a multilingual language model finds documents related to a query. It runs on the user's computer, so nothing is sent to a server.</p></div>
+<div><h3>Integrity checks</h3><p>The app recomputes each file's SHA-256 hash and compares it with the recorded one. One altered file marks everything that contains it as invalid.</p></div>
+</div>
+<div class="links"><a href="https://github.com/7-ZPUs/MVP">Code</a></div>
+</div></section>
+
+<section class="band sea"><div class="in split flip">
 <img src="assets/universitea.webp" alt="Home page of the UniversiTea shop" loading="lazy">
 <div>
-<h2>Software built in teams</h2>
-<h3 style="margin-top:24px">DIP Viewer</h3>
-<p>A desktop app for searching and verifying digital archives, with semantic search. I worked mainly on the search interface: filters, results and their integration tests. Angular, Electron, TypeScript.</p>
-<div class="links"><a href="https://github.com/7-ZPUs/MVP">Code</a></div>
-<h3 style="margin-top:20px">UniversiTea</h3>
-<p>A mock tea shop designed to meet WCAG 2.1 AA, shown here. I worked on both the front end and the PHP back end of the shop, product and admin pages, plus the mobile menu and accessibility fixes. PHP, SQL, CSS, JavaScript.</p>
+<h2>UniversiTea: an accessible online shop</h2>
+<p>A mock tea shop built by a team of four and designed to meet WCAG 2.1 AA. I worked on both the front end and the PHP back end of the shop, product and admin pages, plus the mobile menu and accessibility fixes. PHP, SQL, CSS, JavaScript.</p>
 <div class="links"><a href="https://github.com/unrealyozora/UniversiTea">Code</a></div>
 </div>
 </div></section>
 
-<section class="band sea" id="about"><div class="in">
+<section class="band" id="about"><div class="in">
 <h2>About</h2>
 <div class="facts">
 <div><h3>University of Trento</h3><p>MSc in Artificial Intelligence Systems, in progress.</p></div>
@@ -109,7 +117,7 @@ img{display:block;max-width:100%;height:auto}
 </div>
 </div></section>
 </main>
-<footer class="band" id="contact"><div class="in">
+<footer class="band sea" id="contact"><div class="in">
 <h2>Get in touch</h2>
 <p>The best way to reach me is <a href="https://www.linkedin.com/in/lorenzo-soligo-2a7401268">LinkedIn</a>. My code is on <a href="https://github.com/Solgio">GitHub</a>, and you can <a href="assets/lorenzo-soligo-cv.pdf">download my CV</a>.</p>
 </div></footer>
